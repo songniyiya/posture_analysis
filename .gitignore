@@ -1,0 +1,10 @@
+# 忽略本地secrets文件，防止密钥泄露到GitHub
+.streamlit/secrets.toml
+# 忽略虚拟环境
+.venv/
+# 忽略IDE配置
+.vscode/
+.idea/
+# 忽略缓存
+__pycache__/
+*.pyc

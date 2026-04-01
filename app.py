@@ -7,11 +7,10 @@ import cv2
 import numpy as np
 
 # -------------------------- 百度AI API配置（替换为你的真实密钥） --------------------------
-API_KEY = st.secrets["BAIDU_API_KEY"]
-SECRET_KEY = st.secrets["BAIDU_SECRET_KEY"]
+BAIDU_API_KEY = st.secrets.get("BAIDU_API_KEY", "5TLNKTpnf1k0sMQZjKA1HC8I")
+BAIDU_SECRET_KEY = st.secrets.get("BAIDU_SECRET_KEY", "WSCyYNu9Ghu4mB904wfNCCZ6Hn196j2a")
 BAIDU_ACCESS_TOKEN_URL = "https://aip.baidubce.com/oauth/2.0/token"
 BAIDU_BODY_ANALYSIS_URL = "https://aip.baidubce.com/rest/2.0/image-classify/v1/body_analysis"
-
 
 # -------------------------- 获取百度AI访问令牌 --------------------------
 @st.cache_data(ttl=86400)
